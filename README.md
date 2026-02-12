@@ -23,19 +23,16 @@ A production-grade financial management system that connects to real bank accoun
 <div align="center">
 
 ### Dashboard
-<img src="./mogulbay-showcase/dashboard.png" alt="Dashboard" width="800"/>
-
-### Bank Connection (Plaid)
-<img src="./mogulbay-showcase/plaid-connect.png" alt="Plaid Integration" width="800"/>
+<img src="./showcase/auth-screen-1.webp" alt="Dashboard" width="800"/>
 
 ### Wealth Forecasting
-<img src="./mogulbay-showcase/forecast.png" alt="Forecast Engine" width="800"/>
+<img src="./showcase/dashboard-fore.webp" alt="Forecast Engine" width="800"/>
 
-### Notifications
-<img src="./mogulbay-showcase/notifications.png" alt="Notifications" width="800"/>
+### Accounts
+<img src="./showcase/dashboard-acc.webp" alt="Plaid Integration" width="800"/>
 
-### Guest Access
-<img src="./mogulbay-showcase/guest-access.png" alt="Guest Access" width="800"/>
+### Transactions
+<img src="./showcase/dashboard-trans.webp" alt="Guest Access" width="800"/>
 
 </div>
 
